@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+wq
+*.pyd
+
+# Virtual Environments
+venv/
+env/
+tts_env/
+.venv/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
